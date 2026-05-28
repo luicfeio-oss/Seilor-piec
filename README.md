@@ -1,6 +1,6 @@
 local tool = script.Parent
 
-local DAMAGE = 999999
+local DAMAGE = 99e9
 
 tool.Activated:Connect(function()
 
